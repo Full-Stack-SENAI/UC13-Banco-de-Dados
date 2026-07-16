@@ -1,0 +1,1207 @@
+WEBVTT
+
+00:00:07.155 --> 00:00:23.515
+<v Fernanda Murciano Cidade>Boa noite, pessoal! Opa! Boa noite, pessoal! Estamos iniciando a&#237; nossa primeira aula do m&#243;dulo de banco de dados, certo? Hoje, como eu falei, &#233; a nossa primeira aula, ent&#227;o a gente vai passar um pouco sobre introdu&#231;&#227;o.</v>
+
+00:00:23.755 --> 00:00:32.155
+<v Fernanda Murciano Cidade>Vamos falar um pouco sobre tipo de dados e tudo mais, deixa eu passar aqui. Mas &#233; isso. Me apresentar sua professora Fernanda.</v>
+
+00:00:33.595 --> 00:00:48.435
+<v Fernanda Murciano Cidade>Sou t&#233;cnico em banco de dados, desenvolvedor e Automa&#231;&#227;o de S&#227;o Caetanos do Sul, certo? Ent&#227;o, n&#243;s vamos falar o que &#233; banco de dados, os tipos de dados, os modelos conceituais, o MER e o DER.</v>
+
+00:00:49.035 --> 00:01:00.235
+<v Fernanda Murciano Cidade>Relacionamentos com a chaves, an&#225;lise de estrutura do banco de dados e a&#237; n&#243;s vamos falar um pouco sobre os comandos e desenvolver o nosso banco de dados. Perfeito?</v>
+
+00:01:02.115 --> 00:01:16.075
+<v Fernanda Murciano Cidade>Ent&#227;o, vamos falar sobre os dados e banco de dados, n&#233;? Qual que &#233; a diferen&#231;a entre eles? Dados &#233; tudo aquilo que a gente tem, n&#233;? A gente armazena. Ent&#227;o, por exemplo,</v>
+
+00:01:17.275 --> 00:01:18.315
+<v Fernanda Murciano Cidade>N&#243;s temos a&#237;.</v>
+
+00:01:19.995 --> 00:01:39.195
+<v Fernanda Murciano Cidade>Nome, n&#250;mero, temos imagem, som, e a&#237; tudo que a gente consegue armazenar dentro de tudo que n&#243;s temos, por exemplo, na internet, n&#233;? Por exemplo, no Instagram, TikTok, isso s&#227;o exemplos</v>
+
+00:01:39.355 --> 00:01:56.595
+<v Fernanda Murciano Cidade>Redes sociais que tem dados ali, n&#233;? O v&#237;deo que a gente v&#234;, a imagem que a gente v&#234;. A gente posta uma imagem, ent&#227;o a gente est&#225; praticando ali o banco de dados. A gente est&#225; inserindo, a gente est&#225; alterando, n&#233;? &#192;s vezes a gente tem que alterar com a com a legenda.</v>
+
+00:01:56.995 --> 00:02:12.235
+<v Fernanda Murciano Cidade>Vamos excluir uma foto, n&#243;s inserimos, alteramos, exclu&#237;mos tamb&#233;m. Deixa eu ver o que &#233; mais. Fazemos todos os comandos e a gente est&#225; basicamente.</v>
+
+00:02:12.555 --> 00:02:29.275
+<v Fernanda Murciano Cidade>Alimentando o banco de dados daquela rede social, n&#233;? Ent&#227;o, in&#250;meras palavras, imagens, som tamb&#233;m, n&#233;? Ent&#227;o, Spotify entra nesse quesito, Instagram, aqui tamb&#233;m, que tem esses exemplos, certo?</v>
+
+00:02:30.155 --> 00:02:49.355
+<v Fernanda Murciano Cidade>Banco de dados &#233; tudo que tem, que &#233; o sistema que vai armazenar aquilo que a gente est&#225; querendo, n&#233;? Ent&#227;o, &#233; o sistema por tr&#225;s que vai segurar, conter, vamos colocar, sem armazenar.</v>
+
+00:02:49.515 --> 00:03:09.515
+<v Fernanda Murciano Cidade>E com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:03:10.635 --> 00:03:28.955
+<v Fernanda Murciano Cidade>Vamos colocar um text, sendo do tipo texto, n&#233;? Sendo baixar um texto infinito, ent&#227;o vamos colocar assim, em algumas redes sociais, tem aquele, n&#243;s temos a&#237;, n&#243;s podemos ter somente a</v>
+
+00:03:29.115 --> 00:03:44.395
+<v Fernanda Murciano Cidade>E BENEFICIAMENTO E BENEFICIAMENTO E BENEFICIAMENTO E BENEFICIAMENTO E BENEFICIAMENTO E BENEFICIAMENTO E BENEFICIAMENTO E BEN</v>
+
+00:03:47.675 --> 00:04:06.075
+<v Fernanda Murciano Cidade>nome de um filme, n&#233;? Coisas que v&#227;o ter um fim. A gente pode presumir um fim, n&#233;? Ent&#227;o, &#233; um texto que a gente vai escrever, determinar, com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com</v>
+
+00:04:06.235 --> 00:04:15.755
+<v Fernanda Murciano Cidade>Por exemplo, certo? J&#225; o text, eles s&#227;o textos grandes sem o fim. Ent&#227;o, uma sinopse, se</v>
+
+00:04:17.755 --> 00:04:36.555
+<v Fernanda Murciano Cidade>Certo? Anna e a sinopse e aquele posts tamb&#233;m em algumas redes sociais que n&#227;o tem com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com</v>
+
+00:04:36.635 --> 00:04:52.315
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:04:52.395 --> 00:05:07.915
+<v Fernanda Murciano Cidade>N&#227;o tem uma v&#237;rgula, n&#227;o tem um ponto, que normalmente &#233; um ponto que separa, certo? E n&#243;s temos os tipo float, que eles s&#227;o os que t&#234;m um ponto, ent&#227;o.</v>
+
+00:05:08.155 --> 00:05:22.395
+<v Fernanda Murciano Cidade>O float &#233; de flutuante, n&#233;? Inte de inteiro, certo? Onde que eu vou usar o inteiro? O inteiro eu uso em, por exemplo, n&#250;meros que est&#227;o definidos, ent&#227;o eu vou colocar o n&#250;mero da sua casa, por exemplo.</v>
+
+00:05:23.835 --> 00:05:42.395
+<v Fernanda Murciano Cidade>ou o n&#250;mero de colunas ou se eu estou colocando, por exemplo, que &#233; um livro com a biblioteca com a organiza&#231;&#227;o de uma biblioteca, o livro ele &#233; separado com a categoria e</v>
+
+00:05:42.715 --> 00:05:58.715
+<v Fernanda Murciano Cidade>numera&#231;&#227;o, prateleira, etc. E a gente faz a organiza&#231;&#227;o ali com a bibliotec&#225;ria, certo? E a gente pode usar um &#237;ndice indicando, olha, esse daqui &#233; da coluna tal, da prateleira tal ou do arm&#225;rio tal da vit&#243;ria.</v>
+
+00:05:59.515 --> 00:06:17.115
+<v Fernanda Murciano Cidade>Certo? S&#227;o n&#250;meros definidos. S&#227;o n&#250;meros que a gente pode utilizar para dinheiro. Por exemplo, S&#227;o n&#250;meros que variam. Ou, por exemplo, Temos a altura. Ningu&#233;m tem 1,70 cravado, n&#233;?</v>
+
+00:06:17.315 --> 00:06:35.035
+<v Fernanda Murciano Cidade>As pessoas ainda tem 70 v&#237;rgula, Pereira e Pereira Pereira Pereira Pereira Pereira Pereira Pereira Pereira A gente escreve normalmente, a gente escreve a altura, por exemplo, em 1.70, por exemplo, certo? N&#243;s temos o tipo data.</v>
+
+00:06:36.075 --> 00:06:46.755
+<v Fernanda Murciano Cidade>eles v&#227;o falar as datas n&#233; ent&#227;o o estilo americano com a data e o date time certo deixa s&#243; dar uma olhadinha</v>
+
+00:08:24.315 --> 00:08:42.555
+<v Fernanda Murciano Cidade>Perfeito. Voc&#234; sabe o que tem daqui? Nossa, pessoal. E a&#237;, aqui? Espa&#231;o de ver se eu consigo Espa&#231;o de com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:08:43.955 --> 00:08:49.435
+<v Fernanda Murciano Cidade>Consolo a com a com a com a com a com a com a com a com a com a com a com a com a com a com a.</v>
+
+00:08:53.035 --> 00:08:53.395
+<v Fernanda Murciano Cidade>Mec&#226;nico.</v>
+
+00:09:14.155 --> 00:09:23.555
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:09:25.355 --> 00:09:43.995
+<v Fernanda Murciano Cidade>E a Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o</v>
+
+00:09:45.195 --> 00:10:00.715
+<v Fernanda Murciano Cidade>A Dantas Americanas. Ent&#227;o, primeiro um ano, depois o m&#234;s e depois o dia. &#201; a mesma coisa e a&#237; a gente vai no Dantas Sign, s&#243; que a&#237; a gente coloca os minutos e os segundos, a hora, minutos e segundos.</v>
+
+00:10:01.035 --> 00:10:18.875
+<v Fernanda Murciano Cidade>Certo? N&#243;s vamos ter foto e a foto, n&#233;? Os aqui com a foto, imagens, que seriam o image e o bar bin&#225;rio, n&#233;? Que a&#237; eu sou o que as redes sociais a gente utilizam, certo? Pereira aqui, pessoal.</v>
+
+00:10:19.675 --> 00:10:38.435
+<v Fernanda Murciano Cidade>Temos aqui os tipos primitivos n&#233; ent&#227;o por exemplo os num&#233;ricos n&#233; o dia inteiro n&#243;s temos uma varia&#231;&#227;o n&#233; mas a&#237; &#233; isso daqui pessoal eu estou mostrando mas a gente n&#227;o a gente vai usar em casas bem especial</v>
+
+00:10:39.355 --> 00:10:54.315
+<v Fernanda Murciano Cidade>Certo? N&#227;o precisa se preocupar e n&#227;o precisa oligar e come&#231;ar a praticar isso com a gente vai usar em casos muito espec&#237;ficos. Ent&#227;o eu recomendo que voc&#234;s comecem pelo b&#225;sico, ent&#227;o utilizando o pint aqui, certo?</v>
+
+00:10:58.355 --> 00:11:13.475
+<v Fernanda Murciano Cidade>Teixeira da Gremmelmaier a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a</v>
+
+00:11:14.315 --> 00:11:29.915
+<v Fernanda Murciano Cidade>De n&#250;meros reais, n&#243;s vamos falar do decimal, que s&#227;o os n&#250;meros decimais. A gente vai colocar ali as casas decimais. Flat, double, real. E de n&#250;mero l&#243;gico, n&#243;s vamos ter o Par</v>
+
+00:11:30.555 --> 00:11:49.115
+<v Fernanda Murciano Cidade>Certo? Boolean sendo o verdadeiro fato, certo? De data tempo, como eu tinha falado para voc&#234;s, n&#243;s temos a&#237; Data tempo, n&#233;? N&#243;s temos o date, a date time, que a gente viu, acabou de ver.</v>
+
+00:11:50.195 --> 00:11:56.995
+<v Fernanda Murciano Cidade>Time stamp, o time, que sorria s&#243; um tempo a hora e a gente vai.</v>
+
+00:11:58.355 --> 00:12:17.875
+<v Fernanda Murciano Cidade>De tipos literal, a gente tem um caractere que a gente vai utilizar bastante, n&#233;? Que seria o char, que a&#237; a gente vai colocar somente um e um caractere. O char, ele &#233; conhecido por ocupar muito com o espa&#231;o de mem&#243;ria, certo?</v>
+
+00:12:18.395 --> 00:12:37.395
+<v Fernanda Murciano Cidade>Mas a&#237; a gente tem que lembrar, pessoal, que a gente economizar o Espa&#231;o de Morais n&#227;o quer dizer que a gente vai, como posso dizer, a gente vai otimizar o nosso banco de dados. &quot;Ah, eu n&#227;o vou estar ocupando muito e tudo mais&quot;. Mas a&#237; a gente prejudica a escalabilidade.</v>
+
+00:12:37.515 --> 00:12:37.875
+<v Fernanda Murciano Cidade>Pontes.</v>
+
+00:12:37.955 --> 00:12:57.355
+<v Fernanda Murciano Cidade>Ent&#227;o a gente sempre tem que pensar que eu estou fazendo pro mercadinho da esquina, mas esse mercadinho da esquina ele pode ficar grande, certo? Ent&#227;o ele pode virar uma franquia e a gente pode pensar que ele vai precisar de uma escalabilidade, certo?</v>
+
+00:12:57.995 --> 00:12:58.315
+<v Fernanda Murciano Cidade>Ent&#227;o.</v>
+
+00:12:59.515 --> 00:13:18.555
+<v Fernanda Murciano Cidade>O char, que &#233; uma coisa que a gente utiliza, a gente vai utilizar somente um caractere. Qual caractere, professor? A gente percebe qual o exemplo mais cl&#225;ssico que a gente tem? O feminino e o masculino. Ent&#227;o, por exemplo, estou fazendo um cadastro de uma empresa</v>
+
+00:13:19.595 --> 00:13:36.555
+<v Fernanda Murciano Cidade>Do SENAI, por exemplo, estou fazendo cadastro da Fernanda no SENAI. E a&#237;, ao inv&#233;s de eu escrever feminino, ou estou cadastrando outro funcion&#225;rio que escrever masculino, com todas as letras,</v>
+
+00:13:36.875 --> 00:13:52.315
+<v Fernanda Murciano Cidade>e ocupar Espa&#231;o, a gente coloca s&#243; o F e o M, certo? Tamb&#233;m temos aqui o Vargasar. O Vargasar ele &#233; o caracter que a gente vai utilizar, como eu mostrei para voc&#234;s.</v>
+
+00:13:53.035 --> 00:14:11.315
+<v Fernanda Murciano Cidade>Aqui no nosso texto, aqui, que vai ser o texto finito, que a&#237; a gente vai determinar, certo? N&#243;s temos aqui o tipo texto, n&#233;? O text, text, medium text,</v>
+
+00:14:12.275 --> 00:14:30.915
+<v Fernanda Murciano Cidade>E a Dire&#231;&#227;o e Automa&#231;&#227;o e Automa&#231;&#227;o a Dire&#231;&#227;o e Automa&#231;&#227;o a Dire&#231;&#227;o e a Dire&#231;&#227;o e Automa&#231;&#227;o e a Dire&#231;&#227;o e a Dire&#231;&#227;o e a Dire&#231;&#227;o e a Dire&#231;&#227;o e A</v>
+
+00:14:31.875 --> 00:14:50.995
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:14:51.395 --> 00:15:10.835
+<v Fernanda Murciano Cidade>em cada banco de dados, certo? Ent&#227;o vamos falar um pouco sobre o modelo conceito, o modelo de Cabeamento de</v>
+
+00:15:11.595 --> 00:15:30.435
+<v Fernanda Murciano Cidade>Abreu com a Estruturado Conceitual do grupo de dados e as suas tabelas. Ent&#227;o, aqui a gente vai tentar escrever o que a gente vai desenhar, o que a gente vai projetar. Eu sempre falo isso, pessoal, mas n&#227;o deixa de ser uma coisa que a gente n&#227;o</v>
+
+00:15:30.795 --> 00:15:46.835
+<v Fernanda Murciano Cidade>Tavares com a Tiago e a Dire&#231;&#227;o da Silva e a Dire&#231;&#227;o da Silva Tiago da Silva e a Dire&#231;&#227;o da Silva e a Dire&#231;&#227;o da Silva a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a</v>
+
+00:15:47.075 --> 00:16:06.555
+<v Fernanda Murciano Cidade>E claro, cada uma tem os seus desenhos, respectivos desenhos, mas n&#227;o deixa de ser uma forma visual que a gente vai ter, um respaldo visual do nosso do nosso projeto.</v>
+
+00:16:07.235 --> 00:16:21.835
+<v Fernanda Murciano Cidade>Certo? Ent&#227;o o MARE ele &#233; onde a gente vai levantar e que cada tabela precisa. Por exemplo, temos aqui as entidades, ent&#227;o a gente tem funcion&#225;rio, acesso ao sistema e qual que &#233; o</v>
+
+00:16:22.915 --> 00:16:41.075
+<v Fernanda Murciano Cidade>os atributos de cada uma e os relacionamentos que elas t&#234;m E a gente fala um pouco sobre a Cardinalidade e a gente vai abordar mais &#224; frente Depois do There, a gente faz o There que hoje a gente vai ter a representa&#231;&#227;o visual Ent&#227;o a gente projetou</v>
+
+00:16:42.675 --> 00:17:01.955
+<v Fernanda Murciano Cidade>A gente fez o conceito e depois a gente desenhou esse conceito, a gente est&#225; tendo um retorno visual. Por que a gente faz isso? Por que a gente desenha algo que &#233; program&#225;vel? No caso, &#233; um banco de dados. Porque no caso, pessoal, algu&#233;m que tem que entender com a com a com a com a com a com a com a com a com a com a com</v>
+
+00:17:01.995 --> 00:17:21.315
+<v Fernanda Murciano Cidade>Quando a gente faz esse projeto, assim, merder e ainda as pr&#243;ximas etapas do banco, n&#243;s temos a&#237; &#233; onde a gente para e valida se est&#225; tudo correto. Por exemplo, estou olhando aqui o</v>
+
+00:17:21.715 --> 00:17:25.315
+<v Fernanda Murciano Cidade>Modelo conceitual, o diagrama de Lacerda de Lacerda de Lacerda de Lacerda.</v>
+
+00:17:28.075 --> 00:17:46.315
+<v Fernanda Murciano Cidade>Aqui eu n&#227;o tenho muita ideia. Eu pensei, ah, funcion&#225;rio, funcion&#225;rio, eu preciso disso, disso, daquilo, n&#233;, traz atributos. E quando eu passo pra c&#225;, eu tenho um retorno visual que eu entendo, a gente consegue.</v>
+
+00:17:46.835 --> 00:18:05.915
+<v Fernanda Murciano Cidade>Leandra e de Cabeamento e cada funcion&#225;rio tem o seu ID, seu nome registrado, sua idade, a profiss&#227;o e ele possui acesso ao sistema. Ent&#227;o, eu entendo a rela&#231;&#227;o do funcion&#225;rio com o sistema. Vamos ver com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:18:06.275 --> 00:18:25.715
+<v Fernanda Murciano Cidade>funcionar ecossistema, os atributos que ele tem. Ent&#227;o, por exemplo, a minha &#233; importante. Ent&#227;o, se faltasse algum atributo, eu j&#225; poderia</v>
+
+00:18:26.275 --> 00:18:42.675
+<v Fernanda Murciano Cidade>aqui com a atributo que est&#225; faltando e a&#237; eu poderia escrever e alterar, certo? Ou at&#233; mesmo com a cen&#225;rio poss&#237;vel e acesso ao sistema, mas a&#237; o sistema vai precisar mais do que o a Dire&#231;&#227;o do nome dele, certo?</v>
+
+00:18:44.435 --> 00:18:59.475
+<v Fernanda Murciano Cidade>E como eu falei, a gente fala um pouco sobre o modelo conceitual, o relacionamento da cardinalidade. A cardinalidade, pessoal, &#233; algo que eu vou falar como que as tabelas v&#227;o se relacionar.</v>
+
+00:19:00.035 --> 00:19:16.675
+<v Fernanda Murciano Cidade>quem vai ser pai, quem vai ser filho, com a rela&#231;&#227;o deles, certo? Ent&#227;o n&#243;s temos aqui um para um. Ent&#227;o, por exemplo, um exemplo bem cl&#225;ssico que n&#243;s temos no nosso dia a dia. Uma pessoa tem uma habilita&#231;&#227;o.</v>
+
+00:19:16.915 --> 00:19:25.955
+<v Fernanda Murciano Cidade>Certo? Ent&#227;o eu n&#227;o posso ter mais de um RG, por mais de uma CNC, por mais de uma habilita&#231;&#227;o, certo?</v>
+
+00:19:27.955 --> 00:19:28.035
+<v Fernanda Murciano Cidade>And.</v>
+
+00:19:29.195 --> 00:19:42.635
+<v Fernanda Murciano Cidade>Ent&#227;o, &#233; um exemplo que n&#243;s temos, uma pessoa tem uma coisa, no caso aqui a gente podia falar funcionar, um funcion&#225;rio tem um acesso, dependendo do sistema que n&#243;s temos, certo?</v>
+
+00:19:44.115 --> 00:20:03.835
+<v Fernanda Murciano Cidade>N&#243;s temos a&#237; a rela&#231;&#227;o de Almeida N de Almeida N de Almeida N de Almeida N de Almeida Eles v&#227;o sempre representar muitos Muitos, n&#233;? V&#225;rias, certo? Ent&#227;o, por exemplo, um m&#233;dico tem v&#225;rias consultas, ele faz v&#225;rias consultas a</v>
+
+00:20:03.875 --> 00:20:10.595
+<v Fernanda Murciano Cidade>O dia, n&#233;? Ent&#227;o ele tem este compromisso, por exemplo.</v>
+
+00:20:11.955 --> 00:20:26.995
+<v Fernanda Murciano Cidade>E quando a gente fala de M para M, n&#243;s temos v&#225;rios funcion&#225;rios. Eles podem ter acesso a diversos sistemas ao mesmo tempo. Ent&#227;o, por exemplo, voc&#234;s mesmo. Voc&#234;s.</v>
+
+00:20:27.315 --> 00:20:46.795
+<v Fernanda Murciano Cidade>Voc&#234;s n&#227;o pegam uma fila virtual, entre v&#225;rias aspas, para poder acessar com a plataforma, para poder estudar e a&#237; fazer as suas atividades e tudo mais. Enquanto voc&#234;s acessam, v&#225;rios outros alunos est&#227;o acessando, n&#227;o s&#243; os alunos, os monitores, os</v>
+
+00:20:46.835 --> 00:21:05.675
+<v Fernanda Murciano Cidade>Professores, todo mundo est&#225; acessando esse sistema e est&#225; vendo esse sistema, certo? S&#227;o v&#225;rios funcion&#225;rios, v&#225;rias pessoas est&#227;o tendo acesso, mas a luz est&#227;o tendo acessos ao mesmo tempo, a v&#225;rios sistemas ao mesmo tempo, ou a um &#250;nico sistema. E a&#237; seria a Pereira para um.</v>
+
+00:21:06.515 --> 00:21:15.235
+<v Fernanda Murciano Cidade>Pois &#233;. N&#243;s tamb&#233;m temos a&#237; 1 para 0, 0 para M Pronto.</v>
+
+00:21:17.315 --> 00:21:32.755
+<v Fernanda Murciano Cidade>Abreu que &#233; s&#243; isso, isso. O que que seria o zero? O zero n&#227;o &#233; a aus&#234;ncia de um de um relacionamento, mas &#233; que esse relacionamento n&#227;o depende de voc&#234;. Por exemplo. Abreu.</v>
+
+00:21:33.115 --> 00:21:34.115
+<v Fernanda Murciano Cidade>Vamos pegar aqui.</v>
+
+00:21:35.635 --> 00:21:38.755
+<v Fernanda Murciano Cidade>Quando a Jesus fala, por exemplo, de telefone.</v>
+
+00:21:40.115 --> 00:21:42.435
+<v Fernanda Murciano Cidade>&#201; um exemplo que a gente tamb&#233;m tem no nosso dia a dia.</v>
+
+00:21:45.515 --> 00:21:47.555
+<v Fernanda Murciano Cidade>deixa eu colocar um telefone aqui</v>
+
+00:21:50.515 --> 00:21:54.275
+<v Fernanda Murciano Cidade>Esse &#233; o n&#250;mero de telefone, t&#225; gente? Estou fazendo pronto!</v>
+
+00:21:56.115 --> 00:22:11.955
+<v Fernanda Murciano Cidade>E com a Iphone cl&#225;ssico. O n&#250;mero deste telefone, ent&#227;o voc&#234; comprou um celularzinho novo, um chipzinho novo e a&#237; voc&#234; foi l&#225; e foi fazer o cadastro no seu nome.</v>
+
+00:22:12.755 --> 00:22:29.795
+<v Fernanda Murciano Cidade>S&#243; que o n&#250;mero que existe agora, que voc&#234; teve para voc&#234;, ele n&#227;o esperou voc&#234; fazer a solicita&#231;&#227;o com a operadora para ele existir. Eles j&#225; existiram. Ent&#227;o, essa &#233; a rela&#231;&#227;o de um.</v>
+
+00:22:30.195 --> 00:22:46.635
+<v Fernanda Murciano Cidade>Para zero. Uma pessoa queria esse relacionamento, uma pessoa que depende do n&#250;mero. Eu, por exemplo, preciso do meu n&#250;mero para ter</v>
+
+00:22:48.035 --> 00:23:02.115
+<v Fernanda Murciano Cidade>conversar com algu&#233;m, certo? Ent&#227;o o n&#250;mero que eu tenho n&#227;o foi eu que solicitei a operadora e a operadora gerou para mim. Ele j&#225; existia, a operadora s&#243; disponibilizou para mim. Ent&#227;o eu dependo do meu</v>
+
+00:23:02.275 --> 00:23:17.755
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:23:18.595 --> 00:23:32.115
+<v Fernanda Murciano Cidade>A mesma coisa que Anna Anna Anna Franco Muitas pessoas Por exemplo Anna</v>
+
+00:23:33.795 --> 00:23:49.875
+<v Fernanda Murciano Cidade>compra zero e tudo mais. Muitos pacientes querem uma consulta, querem agendamento, mas ao inv&#233;s deles fazerem a solicita&#231;&#227;o para o m&#233;dico,</v>
+
+00:23:50.995 --> 00:24:03.555
+<v Fernanda Murciano Cidade>Aqui, bonitinho, aqui &#233; o m&#233;dico. Ao inv&#233;s deles fazerem a solicita&#231;&#227;o para o m&#233;dico e falar, qual &#233; o m&#233;dico? Eu queria agendar uma consulta.</v>
+
+00:24:04.995 --> 00:24:22.835
+<v Fernanda Murciano Cidade>A consulta j&#225; existia, independente se eles v&#227;o agendar ou n&#227;o, se algu&#233;m vai ocupar aquele hor&#225;rio ou n&#227;o, certo? Ent&#227;o, &#233; essa rela&#231;&#227;o que n&#243;s temos com a parte que recebe o zero, ela n&#227;o vai depender de voc&#234;.</v>
+
+00:24:23.235 --> 00:24:42.635
+<v Fernanda Murciano Cidade>Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes</v>
+
+00:24:42.995 --> 00:24:57.315
+<v Fernanda Murciano Cidade>E eu precisava de Souza com a Santos Franco, mas ele j&#225; existia. Eu n&#227;o tive que fazer uma solicita&#231;&#227;o. O que seria totalmente diferente de uma pessoa para uma habilita&#231;&#227;o, ou pessoa com a RE, por exemplo.</v>
+
+00:24:58.955 --> 00:25:17.475
+<v Fernanda Murciano Cidade>Eu necessariamente preciso e ele precisa de mim para desistir. Ou seja, se eu, Fernanda, por exemplo, eu n&#227;o nas&#231;o, se eu n&#227;o nasci, o n&#250;mero do G n&#227;o foi gerado. O n&#250;mero com o meu nome, o n&#250;mero, o nome, etc.</v>
+
+00:25:18.435 --> 00:25:20.355
+<v Fernanda Murciano Cidade>N&#227;o foi gerado, certo?</v>
+
+00:25:21.635 --> 00:25:41.155
+<v Fernanda Murciano Cidade>No Mundo de Stock pode ser gerado, n&#233;? A&#237; o n&#250;mero do MG utilizado para outra pessoa. Mas com o meu nome n&#227;o foi. Ent&#227;o ele depende de mim para existir. Depende da minha solicita&#231;&#227;o. Habilita&#231;&#227;o &#233; uma coisa. Se eu n&#227;o aprendo a dirigir, por exemplo, eu n&#227;o tenho carteira, eu n&#227;o tenho o n&#250;mero de</v>
+
+00:25:41.315 --> 00:25:57.235
+<v Fernanda Murciano Cidade>Ela n&#227;o existe sem mim, no mesmo quesito, n&#227;o existe, porque ela depende da mesma solicita&#231;&#227;o, sabe? Ent&#227;o &#233; nessa rela&#231;&#227;o que n&#243;s temos com a zero, ele j&#225; existe, mas a&#237;.</v>
+
+00:25:57.395 --> 00:26:02.595
+<v Fernanda Murciano Cidade>Ele n&#227;o, ele j&#225; existe, ele n&#227;o precisa de n&#243;s para existir, certo?</v>
+
+00:26:20.235 --> 00:26:32.675
+<v Fernanda Murciano Cidade>Ent&#227;o, entendemos a parte da rela&#231;&#227;o, mas como que a gente faz a rela&#231;&#227;o? A nossa rela&#231;&#227;o, ela &#233; feita com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com</v>
+
+00:26:33.315 --> 00:26:48.915
+<v Fernanda Murciano Cidade>E a chave, pessoal, por padr&#227;o, a gente coloca com a primeira informa&#231;&#227;o da nossa tabela. Isso &#233; uma informa&#231;&#227;o que a gente n&#227;o vai utilizar. Por exemplo, n&#227;o vai alfetar a tabela, certo?</v>
+
+00:26:49.475 --> 00:27:08.755
+<v Fernanda Murciano Cidade>Ent&#227;o, ela geralmente &#233; uma ID, n&#233;, um ID sendo autocompletada, n&#233;, ent&#227;o ela se autocompleta tranquilamente. ID &#250;nico que se autocompleta, ou seja, o usu&#225;rio</v>
+
+00:27:08.875 --> 00:27:25.395
+<v Fernanda Murciano Cidade>A gente n&#227;o vai ter o trabalho de cadastrar o ID, n&#233;? Lembrando que o nosso usu&#225;rio, ele n&#227;o &#233; o cadastro do ID, pensando que a gente vai cadastrar cada ID sendo o &#250;nico.</v>
+
+00:27:25.955 --> 00:27:45.395
+<v Fernanda Murciano Cidade>Nosso usu&#225;rio teria que lembrar o &#250;ltimo &#250;ltimo n&#250;mero do cadastro. Ent&#227;o ele teria que cadastrar o nome e a Papasidio Papa Perfil. Se ele repetisse um de novo, porque o colega foi registrar alguma coisa, talvez a gente fosse puxar da nossa tabela.</v>
+
+00:27:45.555 --> 00:28:02.595
+<v Fernanda Murciano Cidade>Tavares com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:28:03.475 --> 00:28:23.075
+<v Fernanda Murciano Cidade>E sendo o primeiro, n&#233;? E a gente utiliza ele, pessoal, para a gente fazer as consultas. Exclus&#227;o, puxar informa&#231;&#227;o, fazer altera&#231;&#227;o do nosso banco de dados. Porque, pensem comigo, quantas pessoas, quantas mulheres</v>
+
+00:28:24.235 --> 00:28:43.035
+<v Fernanda Murciano Cidade>Amanda Fernanda existe no SENAI de S&#227;o Paulo. Amanda falando SENAI em S&#227;o Paulo para produzir um pouco. S&#243; no meu SENAI s&#227;o duas Fernanda comigo. S&#227;o duas Fernanda comigo. E no outro de S&#227;o Caetano deve ter</v>
+
+00:28:43.155 --> 00:29:02.715
+<v Fernanda Murciano Cidade>Melo menos mais duas Fernanda, certo? E a gente vai tendo, com a gente olhar, n&#243;s temos aqui em S&#227;o Paulo, acho que, em 92 escolas, incluindo as m&#243;veis. Eu penso em quantas Fernanda n&#227;o existem em 92.</v>
+
+00:29:03.875 --> 00:29:19.155
+<v Fernanda Murciano Cidade>e seria muito trabalhoso a gente procurar pelo nome apesar do meu nome ser um nome que pouca pessoa tem e a gente pode filtrar mas quantas Fernanda por exemplo tem o sobrenome Souza</v>
+
+00:29:19.555 --> 00:29:38.275
+<v Fernanda Murciano Cidade>Silva, Santos, entendeu? Ent&#227;o, &#224;s vezes a gente ficar procurando, a Fernanda, a Fernanda Souza, de RGTAL, certo? Depois da gente ficar fazendo isso, a gente identifica pelo ID.</v>
+
+00:29:39.315 --> 00:29:57.675
+<v Fernanda Murciano Cidade>com a pessoa com a edital, por exemplo, certo? E esse edital, ele vai ser a nossa chave prim&#225;ria. Aqui, vai ser a nossa chave prim&#225;ria. A nossa chave prim&#225;ria, quando a gente faz um</v>
+
+00:29:59.235 --> 00:30:13.875
+<v Fernanda Murciano Cidade>O relacionamento com a gente vai se relacionar com a outra tabela, quando ela vai para a outra tabela, ela n&#227;o vai mais com a chave prim&#225;ria, porque essa tabela ela tem a sua chave prim&#225;ria. Ela vai virar a chave estrangeira.</v>
+
+00:30:14.515 --> 00:30:29.715
+<v Fernanda Murciano Cidade>Certo? Ela vai virar nossa chave estrangeira e a&#237; &#233; assim que n&#243;s vamos nos relacionar, certo? Antes de eu preencher esta tabela aqui, j&#225; que ela est&#225; dependendo do</v>
+
+00:30:30.075 --> 00:30:35.715
+<v Fernanda Murciano Cidade>da Alexandre de Mariano eu vou ter que cadastrar essa aqui, ou no caso &#233; o Pontes de Almeida.</v>
+
+00:30:36.915 --> 00:30:38.515
+<v Fernanda Murciano Cidade>E a chave estrangeira est&#225; aqui.</v>
+
+00:30:40.715 --> 00:30:43.635
+<v Fernanda Murciano Cidade>Ent&#227;o, com a sua chave prim&#225;ria aqui</v>
+
+00:30:44.915 --> 00:31:00.475
+<v Fernanda Murciano Cidade>Aqui, com a de perfil, a gente do livro tem que estar j&#225; definida. Ent&#227;o, por exemplo, existem s&#243; dois perfis, ent&#227;o eles tem que estar preenchidos com a EI de Souza EI de Souza com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:31:00.915 --> 00:31:16.195
+<v Fernanda Murciano Cidade>Para quando vir para o usu&#225;rio, a gente ter que preencher e obrigatoriamente a gente ter que preencher a parte de perfil, certo? E &#233; assim que a gente faz o relacionamento entre essas velas. Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes</v>
+
+00:31:17.035 --> 00:31:35.995
+<v Fernanda Murciano Cidade>Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes Pontes</v>
+
+00:31:36.115 --> 00:31:51.795
+<v Fernanda Murciano Cidade>com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena e com a Lorena Educa&#231;&#227;o</v>
+
+00:31:52.915 --> 00:32:07.915
+<v Fernanda Murciano Cidade>ou excluir ele. N&#243;s temos que lembrar, pessoal, aqui em CAD, n&#243;s criamos qualquer coisa, CAD tabela, &#233; tabela, banco de dados, &#233; pro CAD.</v>
+
+00:32:08.915 --> 00:32:12.875
+<v Fernanda Murciano Cidade>e etc. Tudo que n&#243;s vamos criar a gente cria com Cruz Tia</v>
+
+00:32:18.355 --> 00:32:37.475
+<v Fernanda Murciano Cidade>Alterar, n&#243;s alteramos todos os dados que n&#243;s temos, t&#225;? A gente aqui. E a&#237; a gente tem que alterar com a defini&#231;&#227;o. Altere, tal linha, com a tal ID, substituindo para tal informa&#231;&#227;o, por tal informa&#231;&#227;o, com a id.</v>
+
+00:32:37.515 --> 00:32:53.315
+<v Fernanda Murciano Cidade>Se n&#227;o a gente altera todos os usu&#225;rios nisso. O drop, ele &#233; que nem nos jogos, quem joga entende muito essa ideia, que &#233; dropar, jogar para fora.</v>
+
+00:32:54.275 --> 00:33:13.555
+<v Fernanda Murciano Cidade>O que &#233; apenas excluir aquela linha, certo? O que &#233; diferente da linguagem de manipula&#231;&#227;o dos dados. O que n&#243;s temos aqui o insert, que &#233; o inserir, o delete, que diferente do drop, que &#233; jogar uma</v>
+
+00:33:13.875 --> 00:33:29.315
+<v Fernanda Murciano Cidade>Amanda com a a Dire&#231;&#227;o fora o delete &#233; deletar de vez a Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o Dire&#231;&#227;o e</v>
+
+00:33:30.035 --> 00:33:44.675
+<v Fernanda Murciano Cidade>O update, ele vai ser a atualiza&#231;&#227;o que a gente tem. N&#243;s vamos atualizar. Ent&#227;o, por exemplo, mudei meu nome de solteiro para o meu nome de casado. Ent&#227;o eu fiz um update</v>
+
+00:33:45.155 --> 00:33:47.715
+<v Fernanda Murciano Cidade>com a altera&#231;&#227;o, certo?</v>
+
+00:33:49.795 --> 00:34:01.835
+<v Fernanda Murciano Cidade>N&#243;s temos a&#237; a linguagem de consulta de dados que n&#243;s temos somente o select, onde a gente vai selecionar e a&#237; a gente vai falar, por exemplo, select.</v>
+
+00:34:03.715 --> 00:34:12.995
+<v Fernanda Murciano Cidade>todas as informa&#231;&#245;es, n&#233;, da tabela X, n&#233;, da vela que n&#243;s temos.</v>
+
+00:34:15.275 --> 00:34:33.395
+<v Fernanda Murciano Cidade>Perfeito! E aqui a gente consegue analisar a estrutura do modelo l&#243;gico que a gente tem. Ent&#227;o a gente planejou, a gente fez o MER, a gente fez o DER, e a&#237; a gente passou para a estrutura definitiva que vai ser o nosso c&#243;digo de dados, certo?</v>
+
+00:34:33.795 --> 00:34:39.075
+<v Fernanda Murciano Cidade>Aqui n&#243;s temos aqui, vamos analisar primeiramente aqui.</v>
+
+00:34:41.635 --> 00:34:55.715
+<v Fernanda Murciano Cidade>Essa tabela &#233; o paciente. Vejam que o CPF ele tem dois pontos importantes. Ele &#233; a chave prim&#225;ria, que depende de ficar com a chavinha preta, e ele &#233; um Vargas Car</v>
+
+00:34:56.115 --> 00:35:14.035
+<v Fernanda Murciano Cidade>Porque ele n&#227;o vai ser um n&#250;mero inteiro que a gente vai colocar o ponto, n&#233;? No cpf a gente tem tr&#234;s n&#250;meros, ponto, tr&#234;s n&#250;meros, ponto, tr&#234;s n&#250;meros, tra&#231;o, dois n&#250;meros, certo?</v>
+
+00:35:14.755 --> 00:35:34.315
+<v Fernanda Murciano Cidade>Isso, esse tra&#231;o, ele j&#225; tira com a ideia que ele poderia ser um flute, certo? Ent&#227;o, 14 n&#243;s vamos contar ent&#227;o, dois, tr&#234;s, quatro, porque o ponto tamb&#233;m &#233; caracter&#237;stico, cinco, seis, sete, oito, nove, dez, onze.</v>
+
+00:35:34.555 --> 00:35:42.355
+<v Fernanda Murciano Cidade>12, 13, 14, tudo certinho contando com os pontos e o tra&#231;o. Beleza?</v>
+
+00:35:44.115 --> 00:36:03.315
+<v Fernanda Murciano Cidade>e a&#237; n&#243;s temos ele como chave prim&#225;ria. Mas professora, voc&#234; falou que ele era um n&#250;mero que n&#227;o se repete, sendo &#250;nico e tudo mais. O CPF &#233; exatamente isso, como eu falei para voc&#234;s na hora da aplica&#231;&#227;o.</v>
+
+00:36:04.595 --> 00:36:06.755
+<v Fernanda Murciano Cidade>O exemplo da carnalidade.</v>
+
+00:36:10.035 --> 00:36:25.235
+<v Fernanda Murciano Cidade>O meu n&#250;mero do meu CPF, meu RG, eles n&#227;o foram gerados, eles foram gerados pela solicita&#231;&#227;o minha, no caso de exist&#234;ncia. Eu existi e eu precisei de um RG e de um CPF.</v>
+
+00:36:26.595 --> 00:36:42.835
+<v Fernanda Murciano Cidade>E eles s&#227;o n&#250;meros que n&#227;o v&#227;o se repetir. Podem nascer milhares de pessoas no Brasil. S&#243; hoje. O meu n&#250;mero ele vai estar ocupado e ele n&#227;o vai se repetir. Ent&#227;o a gente pode utilizar esses n&#250;meros que s&#227;o</v>
+
+00:36:43.635 --> 00:37:00.275
+<v Fernanda Murciano Cidade>Desse tipo para ser uma chave prim&#225;ria, certo? Se a gente n&#227;o tem, n&#243;s podemos usar um ID, por exemplo, certo com aquele ID que eu mesmo expliquei para voc&#234;s.</v>
+
+00:37:00.515 --> 00:37:14.155
+<v Fernanda Murciano Cidade>daquele daquele mesmo modelinho beleza n&#243;s temos o Vargaschar que a&#237; a gente exemplifica aqui com a Vargas com a Vargas com a Vargas com a Vargas com a Vargas com a Vargas e</v>
+
+00:37:15.795 --> 00:37:33.075
+<v Fernanda Murciano Cidade>e n&#243;s termos aqui o plano do n&#250;mero que pode ser um inteiro porque o plano de n&#250;mero de plano ele &#233; um n&#250;mero que n&#227;o tem v&#237;rgula e tamb&#233;m a gente pode tranquilamente ter a&#237; a</v>
+
+00:37:35.275 --> 00:37:52.435
+<v Fernanda Murciano Cidade>e quantas n&#250;meros quiser, beleza? N&#243;s temos aqui a Lorena Bar Shark que tamb&#233;m &#233; um outro Bar Shark, nome plano, n&#233;? Bar Shark 20 e o tipo de plano que &#233; o Bar Santos de 10. Perfeito!</v>
+
+00:37:53.155 --> 00:38:12.155
+<v Fernanda Murciano Cidade>Passando para isso, passando para c&#225; pessoal, antes da gente passar para outra tabela, a gente vai ver a cardinalidade que a gente vai representar dessa forma. A cardinalidade aqui t&#225; um para um, ent&#227;o um paciente, ele precisa de apenas uma consulta.</v>
+
+00:38:13.235 --> 00:38:28.595
+<v Fernanda Murciano Cidade>Como assim professora? Eu, Fernanda, vou agendar uma consulta. Preciso de um doutor a&#237;. E a&#237;, s&#243; que na data do hor&#225;rio que eu quero, que eu vou agendar,</v>
+
+00:38:29.715 --> 00:38:48.275
+<v Fernanda Murciano Cidade>eu n&#227;o posso ocupar mais de um, n&#233;? Ent&#227;o, com aquilo seria um para ele, por exemplo, para o paciente ter ele em consultas. Eu posso ter ele em consultas, mas uma 10 horas da manh&#227;, a outra 10:30 e a outra 11 horas e a&#237; assim vai. Muitas consultas</v>
+
+00:38:48.315 --> 00:39:04.275
+<v Fernanda Murciano Cidade>come&#231;a o dia, nenhuma delas, sendo ao mesmo tempo. Por isso a rela&#231;&#227;o de um para um, certo? J&#225; aqui pr&#243;ximo a rela&#231;&#227;o de paciente com a consulta, parece que a gente coloca duas cardinalidades.</v>
+
+00:39:04.835 --> 00:39:17.635
+<v Fernanda Murciano Cidade>A rela&#231;&#227;o de paciente para consulta &#233; um para um, certo? Mas de consulta para paciente j&#225; entra naquele quesito que eu falei para voc&#234;s, o zero para N.</v>
+
+00:39:19.715 --> 00:39:22.515
+<v Fernanda Murciano Cidade>O A data e o hor&#225;rio, ela j&#225; existia.</v>
+
+00:39:24.035 --> 00:39:26.195
+<v Fernanda Murciano Cidade>A data e o hor&#225;rio, ela j&#225; existia.</v>
+
+00:39:27.355 --> 00:39:27.835
+<v Fernanda Murciano Cidade>Martins.</v>
+
+00:39:29.235 --> 00:39:30.115
+<v Fernanda Murciano Cidade>&#201;.</v>
+
+00:39:31.315 --> 00:39:46.515
+<v Fernanda Murciano Cidade>Eu n&#227;o preciso de nenhum paciente para isso. N consultas existem. N vagas de consultas existem. Mas eu n&#227;o preciso de um paciente para existir. Ent&#227;o, zero para N.</v>
+
+00:39:47.315 --> 00:40:04.195
+<v Fernanda Murciano Cidade>Certo? O N pra 0. A mesma coisa acontece aqui. Consulta pra m&#233;dico. Muitos m&#233;dicos e 0 consultas. A mesma coisa aqui do outro lado.</v>
+
+00:40:05.155 --> 00:40:24.555
+<v Fernanda Murciano Cidade>Zero para um. E as duas explicam basicamente a mesma coisa, que &#233; Zero para um. Que &#233; Um m&#233;dico, ele n&#227;o necessariamente precisa de uma consulta, n&#233;? Ele tem outras atividades para fazer. Pensando num hospital grande, &#233;</v>
+
+00:40:24.835 --> 00:40:40.355
+<v Fernanda Murciano Cidade>Se ele n&#227;o tiver consultas, ele vai visitar o paciente que est&#225; no leito, ele vai fazer uma cirurgia, ele vai fazer, se for um hospital ou escola,</v>
+
+00:40:40.595 --> 00:41:00.115
+<v Fernanda Murciano Cidade>Ele vai ensinar os seus alunos, n&#233;, ensinar os seus patr&#245;es, certo? Ent&#227;o, &quot;n&quot; m&#233;dicos n&#227;o precisam de consulta nenhuma para existir, n&#233;? Zero consultas existem, por&#233;m os m&#233;dicos continuam existindo.</v>
+
+00:41:00.435 --> 00:41:15.475
+<v Fernanda Murciano Cidade>N&#227;o &#233; porque eu n&#227;o tenho uma consulta hoje agendada, pensando numa cl&#237;nica particular agora, porque se fosse o SUS &#233; claro que a gente teria um monte de consulta, mas pensando aqui numa con Andrea Particular, eu n&#227;o tenho nenhuma agendada hoje.</v>
+
+00:41:15.795 --> 00:41:27.795
+<v Fernanda Murciano Cidade>Vou para c&#225;, vou, &#233;, vou para o hospital? Vou, porque eu n&#227;o tenho consultas, ent&#227;o estou liberado para fazer outras coisas.</v>
+
+00:41:38.035 --> 00:41:39.555
+<v Fernanda Murciano Cidade>pensando que</v>
+
+00:41:42.395 --> 00:41:55.875
+<v Fernanda Murciano Cidade>Por isso que eu falei, pessoal, o zero ele n&#227;o depende de voc&#234; para existir. No caso, tem zero consultas aqui. As consultas n&#227;o precisam, elas existem, n&#233;?</v>
+
+00:41:57.715 --> 00:42:09.395
+<v Fernanda Murciano Cidade>E elas n&#227;o dependem do m&#233;dico, assim como o m&#233;dico n&#227;o depende delas, da rela&#231;&#227;o delas, certo? Essa &#233; a rela&#231;&#227;o disso. Por exemplo, eu &#233;.</v>
+
+00:42:12.035 --> 00:42:30.995
+<v Fernanda Murciano Cidade>Eu, Fernanda, sou professora, eu venho aqui para o SENAIE, independente de ter aula online ou n&#227;o, no caso aula online ou presencial, n&#233;, porque eu tenho outras atividades. Ah, eu tenho corre&#231;&#245;es a fazer, planejamento de aula, reuni&#245;es a participar.</v>
+
+00:42:31.395 --> 00:42:50.595
+<v Fernanda Murciano Cidade>Certo? Agora, outros quinhentos, ah professora, mas tem gente que a cl&#237;nica &#233; dela e voc&#234; n&#227;o tem agendamento. A&#237; &#233; outros quinhentos, pessoal. Mas a ideia geral &#233; essa, certo? E a&#237;, bom, temos v&#225;rios, zero por um, outra zero. Mas vamos analisar.</v>
+
+00:42:51.795 --> 00:43:08.115
+<v Fernanda Murciano Cidade>aqui Esses dois elementos, eles s&#227;o chaves estrangeiras, n&#233;? Eles est&#227;o at&#233; identificados</v>
+
+00:43:08.515 --> 00:43:22.195
+<v Fernanda Murciano Cidade>com a chavinha preta. Eles s&#227;o chaves estrangeiras, e a gente sempre vai identificar, pessoal, no nosso banco de dados, que &#233; uma chave estrangeira, certo?</v>
+
+00:43:25.075 --> 00:43:28.995
+<v Fernanda Murciano Cidade>N&#227;o n&#227;o coloquem algo como</v>
+
+00:43:31.235 --> 00:43:47.315
+<v Fernanda Murciano Cidade>N&#227;o coloquem algo como, por exemplo, aqui t&#225; paciente e CPF, n&#227;o coloquem somente CPF, identifiquem FK, que &#233; uma chave estrangeira da tabela paciente que se chama</v>
+
+00:43:47.635 --> 00:44:07.075
+<v Fernanda Murciano Cidade>cpf n&#233; ali &#233; o atributo a cpf certo ent&#227;o eu fa&#231;o todo o link pensando que talvez exista o CPF do m&#233;dico ou CPF sei l&#225; do enfermeiro a gente aqui s&#243; est&#225; fazendo o banco de dados relacionado a consulta certo</v>
+
+00:44:07.635 --> 00:44:24.595
+<v Fernanda Murciano Cidade>Mas n&#243;s temos a&#237; um banco de dados. Se a gente fosse fazer de uma cl&#237;nica inteira, de um hospital inteiro, n&#227;o tem s&#243; m&#233;dicos e pacientes no hospital inteiro. N&#243;s temos auxiliares de enfermagem, n&#243;s temos a equipe da empresa.</v>
+
+00:44:24.995 --> 00:44:44.635
+<v Fernanda Murciano Cidade>a equipe da seguran&#231;a. O que &#233; mais? A equipe da seguran&#231;a, limpeza, paciente, m&#233;dico, auxiliar de enfermagem, os enfermeiros, certo? Os m&#233;dicos que s&#227;o, n&#227;o que s&#227;o cir&#250;rgicos, n&#233;? Que s&#227;o m&#233;dicos, os anestesistas, por exemplo.</v>
+
+00:44:44.675 --> 00:45:01.075
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:45:01.315 --> 00:45:16.755
+<v Fernanda Murciano Cidade>E a gente vai identificar o shampoo assim &#233; ficar com a paciente com a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e a e Au</v>
+
+00:45:18.275 --> 00:45:32.355
+<v Fernanda Murciano Cidade>Prim&#225;rias, ou seja, batch art 14 O cpf tem a batch art 14, a linha da tabela da paciente e ela vai ser batch art 14 aqui. FK m&#233;dico CRM</v>
+
+00:45:32.595 --> 00:45:48.595
+<v Fernanda Murciano Cidade>Aqui tamb&#233;m &#233; uma identifica&#231;&#227;o &#250;nica que todo m&#233;dico tem. Inteiro, aqui sendo tamb&#233;m inteiro E como eu falei pra voc&#234;s, essa aqui &#233; a rela&#231;&#227;o deles.</v>
+
+00:45:48.995 --> 00:45:58.595
+<v Fernanda Murciano Cidade>certo? &#201; a rela&#231;&#227;o das tabelas, aqui que a gente vai determinar. &#211;, paciente se relaciona com a consulta, ent&#227;o a gente colocou</v>
+
+00:46:00.275 --> 00:46:04.275
+<v Fernanda Murciano Cidade>&#201; ficar paciente para eu preencher a tabela da Consolo</v>
+
+00:46:05.955 --> 00:46:22.195
+<v Fernanda Murciano Cidade>Eu preciso preencher CPF de paciente, obrigatoriamente. O CPF de paciente, paciente e CPF, n&#227;o vai ficar paciente de Cabeamento. Ele tem que estar impaciente. Ent&#227;o, para eu preencher.</v>
+
+00:46:22.435 --> 00:46:38.115
+<v Fernanda Murciano Cidade>Vamos l&#225;, para eu preencher a tabela consulta, eu tenho que necessariamente preencher essas duas tabelas antes, ou seja, precisa existir um CPF cadastrado em paciente.</v>
+
+00:46:39.715 --> 00:46:56.995
+<v Fernanda Murciano Cidade>Ou seja, precisa ter um paciente cadastrado e precisa existir um m&#233;dico cadastrado para eu colocar o mesmo CPF e o CRM aqui, certo? A&#237; eu vou preencher a consulta. Preenchendo a consulta, pegando pela l&#243;gica da tabela.</v>
+
+00:46:57.635 --> 00:47:12.435
+<v Fernanda Murciano Cidade>N&#243;s vamos ter aqui pedido de exame, ent&#227;o uma consulta virou um exame. O pedido de exame ele tem que ficar consultando n&#250;mero consulta com a nossa chave estrangeira aqui, nossa chave prim&#225;ria que virou chave estrangeira.</v>
+
+00:47:16.995 --> 00:47:18.355
+<v Fernanda Murciano Cidade>Aqui, perfeito!</v>
+
+00:47:19.795 --> 00:47:21.955
+<v Fernanda Murciano Cidade>E n&#243;s temos exame c&#243;digo.</v>
+
+00:47:23.795 --> 00:47:36.195
+<v Fernanda Murciano Cidade>e exame c&#243;digo, ent&#227;o a consulta tem que estar preenchida e exame tem que estar preenchido. Para isso, eu consigo fazer o pedido de exame. Perfeito?</v>
+
+00:47:37.795 --> 00:47:38.515
+<v Fernanda Murciano Cidade>Temos aqui.</v>
+
+00:47:39.915 --> 00:47:46.435
+<v Fernanda Murciano Cidade>tamb&#233;m nem &#233; um tipo de</v>
+
+00:47:49.075 --> 00:48:03.235
+<v Fernanda Murciano Cidade>dado que a gente n&#227;o viu, n&#233;? Esse tipo de dado, que &#233; o tipo money. Professora, qual que &#233; a diferen&#231;a do money para o d&#233;cimo? O money, pessoal, ele vai ser</v>
+
+00:48:05.955 --> 00:48:07.395
+<v Fernanda Murciano Cidade>Pensando em escalabilidade.</v>
+
+00:48:09.475 --> 00:48:23.875
+<v Fernanda Murciano Cidade>e em bolsa de valores, por exemplo, em investimentos no geral. Quando a gente faz um investimento a gente pega ali e baixa o aplicativo ou o aplicativo do banco, todos os bancos agora tem aquele</v>
+
+00:48:24.435 --> 00:48:40.595
+<v Fernanda Murciano Cidade>investimento nele mesmo. O banco n&#227;o est&#225; esperando que voc&#234; seja uma pessoa que vai colocar pouco dinheiro, n&#233;? A Fernanda s&#243; vai botar 10 reais por m&#234;s se botar. Vai ter m&#234;s que ela n&#227;o vai botar.</v>
+
+00:48:40.915 --> 00:48:55.635
+<v Fernanda Murciano Cidade>Certo? Ent&#227;o, o banco tem o tipo money pra qu&#234;? Se a Fernanda colocar 10 reais e a Fernanda colocar 10 milh&#245;es de reais, o banco continue suportando. O banco de dados do banco suporte isso.</v>
+
+00:48:56.595 --> 00:49:15.395
+<v Fernanda Murciano Cidade>Ent&#227;o, o money &#233; muito flex&#237;vel para o que voc&#234; quer. Ent&#227;o, para o que voc&#234; precisa, para o que voc&#234; &#233; no momento. Ent&#227;o, no momento a Fernanda s&#243; pode investir 10 reais. O banco vai suportar isso, mas no dia de Fernanda colocar 10 milh&#245;es, o banco vai</v>
+
+00:49:15.715 --> 00:49:31.235
+<v Fernanda Murciano Cidade>Olhar e falar assim, n&#227;o, tudo bem, filha, s&#243; eu s&#243; coloquei mais zeros ali no seu, no seu banco, n&#233;? E n&#227;o vai travar, n&#227;o vai fazer diferen&#231;a. Pensando em escalabilidade, certo? A gente fala sempre muito em escalabilidade.</v>
+
+00:49:31.635 --> 00:49:34.355
+<v Fernanda Murciano Cidade>Professora, posso usar o tipo d&#233;cimo, por exemplo?</v>
+
+00:49:35.635 --> 00:49:50.675
+<v Fernanda Murciano Cidade>O de Cabeamento pode, mas isso vai afetar a escalabilidade, porque pensem que isso daqui &#233; um voc&#234;s v&#227;o ter que voc&#234;s v&#227;o ter que perguntar quanto que o hospital, por exemplo, aqui fatura faturando X, voc&#234;s v&#227;o ter que fazer o qu&#234;?</v>
+
+00:49:51.555 --> 00:49:58.475
+<v Fernanda Murciano Cidade>Voc&#234;s v&#227;o ter que colocar ali quantos zeros com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:50:00.635 --> 00:50:17.155
+<v Fernanda Murciano Cidade>Vamos colocar a fatura, com a fatura tanto. Perfeito. S&#243; que a&#237;, de um m&#234;s para o outro, triplicou, fez muito sucesso, veio o m&#233;dico famoso. Ent&#227;o eu vou ter que fazer uma altera&#231;&#227;o no meu banco para pegar todo esse zero.</v>
+
+00:50:17.755 --> 00:50:29.235
+<v Fernanda Murciano Cidade>Ent&#227;o o Money foi o Fernanda, ele se adapta a tudo isso. Perfeito. Deixa eu ver. Tamb&#233;m aqui t&#225; em date somente. E Integrada perfeito.</v>
+
+00:50:32.395 --> 00:50:32.915
+<v Fernanda Murciano Cidade>Vamos usar.</v>
+
+00:50:35.355 --> 00:50:37.635
+<v Fernanda Murciano Cidade>fazer uma</v>
+
+00:50:39.275 --> 00:50:42.675
+<v Fernanda Murciano Cidade>Okay, certo? Vamos l&#225; procurar.</v>
+
+00:50:56.435 --> 00:50:56.595
+<v Fernanda Murciano Cidade>Okay.</v>
+
+00:51:00.115 --> 00:51:00.355
+<v Fernanda Murciano Cidade>I O.</v>
+
+00:51:05.555 --> 00:51:13.955
+<v Fernanda Murciano Cidade>aqui no draw eu pessoal n&#243;s temos uma parte espec&#237;fica para bancos girados antes disso porque</v>
+
+00:51:21.795 --> 00:51:33.875
+<v Fernanda Murciano Cidade>com a IO vai ser a nossa primeira op&#231;&#227;o, no caso aqui &#243;, temos aqui a mesma op&#231;&#227;o, perfeito e a&#237; chama rela&#231;&#227;o de E</v>
+
+00:51:35.555 --> 00:51:46.995
+<v Fernanda Murciano Cidade>Aqui n&#243;s vamos ter as tabelas, por exemplo, tipo PK, tabela, aqui vamos ter itens, rela&#231;&#245;es, M para M</v>
+
+00:51:48.515 --> 00:51:57.315
+<v Fernanda Murciano Cidade>Voc&#234; vai ver Mariano para Mariano, por exemplo. O Martins O Martins Martins Martins M</v>
+
+00:51:59.155 --> 00:52:13.435
+<v Fernanda Murciano Cidade>O Martins Santos N&#243;s temos aqui o fluxograma que a gente pode fazer a nossa Martins de Lacerda Santos Vamos aqui Martins Martins Martins de A</v>
+
+00:52:30.515 --> 00:52:31.755
+<v Fernanda Murciano Cidade>aqui certinho</v>
+
+00:52:39.595 --> 00:52:39.875
+<v Fernanda Murciano Cidade>Fernanda.</v>
+
+00:52:45.315 --> 00:52:45.595
+<v Fernanda Murciano Cidade>Fernanda.</v>
+
+00:53:06.995 --> 00:53:07.795
+<v Fernanda Murciano Cidade>I think it&#39;s a phone.</v>
+
+00:53:12.515 --> 00:53:17.795
+<v Fernanda Murciano Cidade>Vamos fazer com a paciente, eu vou dar um exemplo diferente, por exemplo, que &#233;</v>
+
+00:53:20.755 --> 00:53:23.555
+<v Fernanda Murciano Cidade>Usu&#225;rio, n&#233;? Vamos pensar agora num banco.</v>
+
+00:53:25.075 --> 00:53:27.715
+<v Fernanda Murciano Cidade>O usu&#225;rio, n&#243;s vamos usar o Haiti.</v>
+
+00:53:29.075 --> 00:53:29.115
+<v Fernanda Murciano Cidade>O.</v>
+
+00:53:39.035 --> 00:53:49.795
+<v Fernanda Murciano Cidade>Perfeito Beleza, ent&#227;o aqui &#233; o &#250;nico tipo Integrada Nosso usu&#225;rio a gente vai ter que baixar</v>
+
+00:53:54.915 --> 00:53:57.475
+<v Fernanda Murciano Cidade>de 40 perfeito</v>
+
+00:53:59.155 --> 00:54:09.075
+<v Fernanda Murciano Cidade>Vamos colocar aqui bonitinho com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a de</v>
+
+00:54:24.515 --> 00:54:34.515
+<v Fernanda Murciano Cidade>Para que a gente saiba onde a gente est&#225; verificando, t&#225;, pessoal? Eu vou pedir o CPF do usu&#225;rio.</v>
+
+00:54:36.115 --> 00:54:38.355
+<v Fernanda Murciano Cidade>I see a</v>
+
+00:54:40.595 --> 00:54:54.235
+<v Fernanda Murciano Cidade>Tipo com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:55:11.955 --> 00:55:21.075
+<v Fernanda Murciano Cidade>Perfeito. S&#243; isso que a gente precisa. Nosso usu&#225;rio, ele vai ter ali o saldo banc&#225;rio.</v>
+
+00:55:33.075 --> 00:55:33.155
+<v Fernanda Murciano Cidade>I</v>
+
+00:56:24.595 --> 00:56:25.955
+<v Fernanda Murciano Cidade>Santos vai ter.</v>
+
+00:56:28.755 --> 00:56:29.795
+<v Fernanda Murciano Cidade>Saldo.</v>
+
+00:56:32.195 --> 00:56:32.755
+<v Fernanda Murciano Cidade>Voc&#234;.</v>
+
+00:56:35.555 --> 00:56:37.075
+<v Fernanda Murciano Cidade>No money, money.</v>
+
+00:56:38.475 --> 00:56:44.275
+<v Fernanda Murciano Cidade>Beleza? Ent&#227;o, o usu&#225;rio vai ter o seu saldo</v>
+
+00:56:47.275 --> 00:56:52.515
+<v Fernanda Murciano Cidade>vamos pensar aqui a conta tamb&#233;m n&#233; o usu&#225;rio vai ter a sua conta</v>
+
+00:56:55.665 --> 00:56:56.065
+<v Fernanda Murciano Cidade>Toma.</v>
+
+00:57:13.075 --> 00:57:26.995
+<v Fernanda Murciano Cidade>E com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+00:57:37.315 --> 00:57:37.435
+<v Fernanda Murciano Cidade>Yeah.</v>
+
+00:57:39.475 --> 00:57:40.115
+<v Fernanda Murciano Cidade>de</v>
+
+00:57:41.075 --> 00:57:42.075
+<v Fernanda Murciano Cidade>Santos.</v>
+
+00:58:07.715 --> 00:58:08.675
+<v Fernanda Murciano Cidade>Jesus very cute.</v>
+
+00:58:13.915 --> 00:58:18.675
+<v Fernanda Murciano Cidade>deixa eu ver n&#227;o, esses aqui s&#227;o os dados do usu&#225;rio, n&#233;? Ent&#227;o eu estou certo. Voc&#234; quer ficar</v>
+
+00:58:21.835 --> 00:58:22.515
+<v Fernanda Murciano Cidade>Martins.</v>
+
+00:58:24.755 --> 00:58:33.355
+<v Fernanda Murciano Cidade>usu&#225;rio da Melo Teixeira Teixeira Teixeira Teixeira e a gente pode ter uma parte FR</v>
+
+00:58:36.435 --> 00:58:42.795
+<v Fernanda Murciano Cidade>a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a Dire&#231;&#227;o a</v>
+
+00:58:44.595 --> 00:58:57.795
+<v Fernanda Murciano Cidade>e a&#237; vai ser Eita deixa essa parte de investimento a gente pode aqui &#243; t&#225; vendo investimento aqui pensa no investimento pessoal a gente tem v&#225;rios tipos de investimento</v>
+
+00:59:02.035 --> 00:59:02.075
+<v Fernanda Murciano Cidade>I.</v>
+
+00:59:04.115 --> 00:59:04.235
+<v Fernanda Murciano Cidade>H.</v>
+
+00:59:05.395 --> 00:59:05.675
+<v Fernanda Murciano Cidade>Fernanda.</v>
+
+00:59:14.755 --> 00:59:15.035
+<v Fernanda Murciano Cidade>Martins.</v>
+
+00:59:16.235 --> 00:59:23.555
+<v Fernanda Murciano Cidade>Perfeito. Vamos l&#225;. Temos renda fixa, renda vari&#225;vel, fundo de investimento.</v>
+
+00:59:28.755 --> 00:59:45.395
+<v Fernanda Murciano Cidade>Eu vou usar aqui o meu banco como um exemplo, t&#225; pessoal? S&#243; para eu ver certinho que eu preciso da ideia de como que &#233;. Aqui que a gente utiliza a todo tempo, n&#233;? Mas a gente acaba n&#227;o vendo.</v>
+
+00:59:51.875 --> 00:59:51.915
+<v Fernanda Murciano Cidade>I</v>
+
+00:59:53.315 --> 01:00:01.235
+<v Fernanda Murciano Cidade>Consolo Santana, BE</v>
+
+01:00:13.875 --> 01:00:13.995
+<v Fernanda Murciano Cidade>Yes.</v>
+
+01:00:15.955 --> 01:00:16.075
+<v Fernanda Murciano Cidade>Yeah.</v>
+
+01:00:20.835 --> 01:00:21.115
+<v Fernanda Murciano Cidade>Martins.</v>
+
+01:00:23.995 --> 01:00:25.315
+<v Fernanda Murciano Cidade>Official perfect.</v>
+
+01:01:02.435 --> 01:01:04.595
+<v Fernanda Murciano Cidade>quantidade aqui vestida</v>
+
+01:01:06.435 --> 01:01:07.315
+<v Fernanda Murciano Cidade>Emerson Melo.</v>
+
+01:01:24.515 --> 01:01:27.555
+<v Fernanda Murciano Cidade>Bullying. I&#39;m bullying.</v>
+
+01:01:29.955 --> 01:01:30.275
+<v Fernanda Murciano Cidade>What?</v>
+
+01:01:37.715 --> 01:01:41.195
+<v Fernanda Murciano Cidade>Vamos com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:01:45.235 --> 01:01:46.315
+<v Fernanda Murciano Cidade>e vai investir</v>
+
+01:01:54.915 --> 01:01:55.235
+<v Fernanda Murciano Cidade>Educa&#231;&#227;o.</v>
+
+01:01:57.955 --> 01:01:57.995
+<v Fernanda Murciano Cidade>E</v>
+
+01:02:43.235 --> 01:02:46.675
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com</v>
+
+01:02:49.075 --> 01:02:49.235
+<v Fernanda Murciano Cidade>Okay.</v>
+
+01:02:51.435 --> 01:02:51.595
+<v Fernanda Murciano Cidade>Melo.</v>
+
+01:02:54.635 --> 01:02:55.155
+<v Fernanda Murciano Cidade>Campara.</v>
+
+01:02:58.515 --> 01:02:59.635
+<v Fernanda Murciano Cidade>tipo dente</v>
+
+01:03:04.755 --> 01:03:05.795
+<v Fernanda Murciano Cidade>e o Chico</v>
+
+01:03:12.555 --> 01:03:12.755
+<v Fernanda Murciano Cidade>Alright.</v>
+
+01:03:21.475 --> 01:03:21.715
+<v Fernanda Murciano Cidade>Consolo.</v>
+
+01:03:23.155 --> 01:03:27.715
+<v Fernanda Murciano Cidade>Vamos fazer bem simplesinho, tipo a</v>
+
+01:03:30.115 --> 01:03:33.315
+<v Fernanda Murciano Cidade>eu fa&#231;o uma tabela de tipo</v>
+
+01:03:35.155 --> 01:03:35.435
+<v Fernanda Murciano Cidade>Martins.</v>
+
+01:04:07.635 --> 01:04:08.115
+<v Fernanda Murciano Cidade>I G.</v>
+
+01:05:05.235 --> 01:05:06.035
+<v Fernanda Murciano Cidade>Tamb&#233;m.</v>
+
+01:07:19.835 --> 01:07:31.795
+<v Fernanda Murciano Cidade>Beleza! A&#237; n&#243;s temos a&#237; e vamos fazer a rela&#231;&#227;o. Ent&#227;o, a de um usu&#225;rio, ent&#227;o com a usu&#225;rio ele tem a sua, vamos aqui at&#233; com a pontinha.</v>
+
+01:07:34.235 --> 01:07:34.355
+<v Fernanda Murciano Cidade>So.</v>
+
+01:07:50.835 --> 01:08:05.315
+<v Fernanda Murciano Cidade>a Dire&#231;&#227;o perfeito n&#243;s vamos ter investimento e investimento vai trazer aqui vou trazer aqui e esse tipo investimento vai trazer aqui</v>
+
+01:08:06.195 --> 01:08:06.235
+<v Fernanda Murciano Cidade>I</v>
+
+01:08:13.755 --> 01:08:17.555
+<v Fernanda Murciano Cidade>Ent&#227;o o usu&#225;rio aqui chega perto</v>
+
+01:08:26.195 --> 01:08:30.915
+<v Fernanda Murciano Cidade>a rela&#231;&#227;o de um para um, e um usu&#225;rio s&#243; pode ter uma conta.</v>
+
+01:08:33.875 --> 01:08:36.595
+<v Fernanda Murciano Cidade>Conta. Existe.</v>
+
+01:08:37.715 --> 01:08:39.555
+<v Fernanda Murciano Cidade>a partir de usu&#225;rio, ent&#227;o</v>
+
+01:08:43.395 --> 01:08:48.595
+<v Fernanda Murciano Cidade>Conta com tudo que ele precisa, s&#243; existe porque ele solicita.</v>
+
+01:08:57.555 --> 01:08:57.595
+<v Fernanda Murciano Cidade>I.</v>
+
+01:09:00.755 --> 01:09:02.195
+<v Fernanda Murciano Cidade>Investimento.</v>
+
+01:09:04.035 --> 01:09:11.555
+<v Fernanda Murciano Cidade>Eu posso ter a conta usu&#225;rio para investimento, uma conta pode ter v&#225;rias vezes.</v>
+
+01:09:13.155 --> 01:09:13.635
+<v Fernanda Murciano Cidade>N</v>
+
+01:09:15.475 --> 01:09:20.115
+<v Fernanda Murciano Cidade>E este investimento, ele pode existir em v&#225;rias contas.</v>
+
+01:09:23.875 --> 01:09:29.155
+<v Fernanda Murciano Cidade>Tavares, perfeitos. Saldo, saldo existe em</v>
+
+01:09:31.355 --> 01:09:34.035
+<v Fernanda Murciano Cidade>Um saldo pra uma conta.</v>
+
+01:09:38.435 --> 01:09:38.595
+<v Fernanda Murciano Cidade>Okay.</v>
+
+01:09:41.715 --> 01:09:44.275
+<v Fernanda Murciano Cidade>E a conta s&#243; pode ter um saldo.</v>
+
+01:09:47.235 --> 01:09:52.035
+<v Fernanda Murciano Cidade>Tipo de investimento, ent&#227;o v&#227;o ser v&#225;rios tipos de investimento.</v>
+
+01:09:54.675 --> 01:09:56.915
+<v Fernanda Murciano Cidade>Para agora os investimentos.</v>
+
+01:09:59.715 --> 01:10:05.795
+<v Fernanda Murciano Cidade>&#201; a mesma coisa com a Lorena com v&#225;rios investimentos para v&#225;rios tipos.</v>
+
+01:10:07.115 --> 01:10:08.915
+<v Fernanda Murciano Cidade>Perfeito, assim voltamos.</v>
+
+01:10:10.195 --> 01:10:14.035
+<v Fernanda Murciano Cidade>simples. EAD? Ent&#227;o vamos l&#225; no</v>
+
+01:10:16.275 --> 01:10:20.355
+<v Fernanda Murciano Cidade>SMS a gente projetou um pouco, n&#233;? Ent&#227;o vamos criar um pouco.</v>
+
+01:10:21.835 --> 01:10:22.035
+<v Fernanda Murciano Cidade>Franco.</v>
+
+01:10:35.155 --> 01:10:50.095
+<v Fernanda Murciano Cidade>Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares com a Tavares</v>
+
+01:10:51.435 --> 01:10:55.555
+<v Fernanda Murciano Cidade>Vamos chamar o banco</v>
+
+01:10:56.835 --> 01:10:57.235
+<v Fernanda Murciano Cidade>Sim.</v>
+
+01:10:59.875 --> 01:11:04.915
+<v Fernanda Murciano Cidade>Esse &#233; o novo banco e j&#225; t&#225; com a Teixeira em gente n&#227;o adianta roubar n&#227;o</v>
+
+01:11:17.075 --> 01:11:21.795
+<v Fernanda Murciano Cidade>Perfeito! Banco de Lacerda aqui.</v>
+
+01:11:22.915 --> 01:11:32.275
+<v Fernanda Murciano Cidade>Vamos ter a parte de Tabelas, mas n&#227;o vamos ter nenhuma tabela, porque a gente ainda n&#227;o fez a tabela. Ent&#227;o vamos aqui com a bot&#227;o direito, nova consulta.</v>
+
+01:11:34.995 --> 01:11:35.715
+<v Fernanda Murciano Cidade>E aqui.</v>
+
+01:11:39.475 --> 01:11:41.595
+<v Fernanda Murciano Cidade>Zero Borba Santana.</v>
+
+01:11:43.955 --> 01:11:45.555
+<v Fernanda Murciano Cidade>Banco Cidade, n&#243;s vamos</v>
+
+01:11:46.915 --> 01:12:02.115
+<v Fernanda Murciano Cidade>Aqui perfeito, n&#243;s vamos colocar com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:12:02.355 --> 01:12:15.315
+<v Fernanda Murciano Cidade>Estamos dentro da tabela, estamos usando. Agora o meu banco, ele sabe que o meu SPSMS, ele sabe que eu estou utilizando essa tabela. N&#227;o estou utilizando qualquer outra que eu tenha. Perfeito?</v>
+
+01:12:16.195 --> 01:12:25.955
+<v Fernanda Murciano Cidade>Criamos o banco, o banco de dados e agora vamos criar nossa primeira tabela. Nossa primeira tabela, ela pode ser o usu&#225;rio. Ent&#227;o aqui.</v>
+
+01:12:33.635 --> 01:12:47.235
+<v Fernanda Murciano Cidade>Lembrando uma coisa que eu esqueci de pontuar, pessoal, &#233; que voc&#234;s viram que eu escrevi tudo em min&#250;sculo. Por qu&#234;? Porque o banco, nem sempre quem cria, quem modela, &#233; quem</v>
+
+01:12:47.555 --> 01:12:51.955
+<v Fernanda Murciano Cidade>Quem quem trabalha na prot com a&#231;&#227;o do banco?</v>
+
+01:12:54.195 --> 01:12:54.835
+<v Fernanda Murciano Cidade>Ent&#227;o</v>
+
+01:12:59.555 --> 01:13:14.035
+<v Fernanda Murciano Cidade>Nem sempre, n&#233;? Ent&#227;o, por exemplo, eu criei aqui a modelagem, s&#243; que eu fui direcionando para outro trabalho ou fui fazer outra outra tarefa. Ent&#227;o, o pr&#243;ximo ele vai bater e vai utilizar a minha modelagem como</v>
+
+01:13:17.475 --> 01:13:36.955
+<v Fernanda Murciano Cidade>Como guia, como norte, como mapa, certo? Ent&#227;o se ele t&#225; vendo tudo min&#250;sculo, ele vai escrever da mesma forma. Ent&#227;o a gente escreve tudo min&#250;sculo por padr&#227;o, t&#225;? Por boas pr&#225;ticas, certo? Porque a&#237; n&#227;o vai afetar o backend, o frontend, porque eles v&#227;o se relacionar diretamente.</v>
+
+01:13:37.115 --> 01:13:46.675
+<v Fernanda Murciano Cidade>Exatamente, t&#225;? Ent&#227;o, se a gente for escrever com a letra mai&#250;scula e tudo mais, e a gente sabe, voc&#234;s j&#225; est&#227;o a&#237; com a de dados, voc&#234;s sabem que a gente est&#225;.</v>
+
+01:13:47.955 --> 01:14:03.955
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:14:04.275 --> 01:14:13.315
+<v Fernanda Murciano Cidade>com a linguagens elas s&#227;o muito sens&#237;veis porque as palavras com a primeira letra mai&#250;scula elas s&#227;o palavras</v>
+
+01:14:16.355 --> 01:14:29.075
+<v Fernanda Murciano Cidade>do sistema, s&#243; pelo menos do sistema, certo? Ent&#227;o a gente faz essa prototipa&#231;&#227;o dessa forma para que n&#227;o tenhamos problemas de conflito nas outras partes.</v>
+
+01:14:29.835 --> 01:14:38.995
+<v Fernanda Murciano Cidade>Ent&#227;o eu n&#227;o j&#225; escrevo tudo no m&#250;sculo, t&#225;? N&#227;o. Quem inventa &#233; o nome. Tem gente que cria os outros comandos do banco de dados por cima.</v>
+
+01:14:40.595 --> 01:14:40.835
+<v Fernanda Murciano Cidade>Morais.</v>
+
+01:14:43.475 --> 01:14:48.355
+<v Fernanda Murciano Cidade>Tudo mais, quando chega nos nomes e tudo mais, a gente diminui.</v>
+
+01:14:49.635 --> 01:14:51.475
+<v Fernanda Murciano Cidade>A&#237; eu fico por voc&#234;, eu gosto.</v>
+
+01:14:52.915 --> 01:15:05.075
+<v Fernanda Murciano Cidade>de min&#250;sculo, aproveita o escrito de min&#250;sculo, mas n&#227;o afeta em nada. A gente tem o zoom aro, j&#225; vou botar o ponto e v&#237;rgula e aqui eu vou colocar aqui</v>
+
+01:15:08.115 --> 01:15:11.715
+<v Fernanda Murciano Cidade>Ative o usu&#225;rio de Jesus com a com a v&#237;rgula</v>
+
+01:15:13.395 --> 01:15:15.395
+<v Fernanda Murciano Cidade>Daqui a pouco eu t&#244; a gente t&#225; no ano.</v>
+
+01:15:18.355 --> 01:15:18.915
+<v Fernanda Murciano Cidade>a</v>
+
+01:15:22.755 --> 01:15:25.315
+<v Fernanda Murciano Cidade>e endere&#231;o, endere&#231;o.</v>
+
+01:15:27.155 --> 01:15:28.035
+<v Fernanda Murciano Cidade>Perfeito.</v>
+
+01:17:04.235 --> 01:17:04.755
+<v Fernanda Murciano Cidade>Okay.</v>
+
+01:17:17.395 --> 01:17:17.435
+<v Fernanda Murciano Cidade>E?</v>
+
+01:17:19.675 --> 01:17:20.595
+<v Fernanda Murciano Cidade>Clemente.</v>
+
+01:17:57.155 --> 01:17:57.195
+<v Fernanda Murciano Cidade>E?</v>
+
+01:18:02.915 --> 01:18:03.515
+<v Fernanda Murciano Cidade>Tiago.</v>
+
+01:18:14.115 --> 01:18:30.835
+<v Fernanda Murciano Cidade>Esse identity, pessoal, ele &#233; o que? Eu tinha colocado autenticamente que era o comando que a gente tinha diferente, mas ele agora est&#225; com a identity. Identity ele est&#225;, ele faz assim.</v>
+
+01:18:31.395 --> 01:18:38.355
+<v Fernanda Murciano Cidade>Ele come&#231;a com a um auto incremento, assim ele n&#227;o vai precisar que a gente coloque nada.</v>
+
+01:18:39.955 --> 01:18:51.315
+<v Fernanda Murciano Cidade>Ele come&#231;a em um e vai com a metade em um, beleza? Ent&#227;o j&#225; que eu jogou o qu&#234;? Que ele &#233; um inteiro, ele vai se autocompletar e ele vai sair com a chave prim&#225;ria.</v>
+
+01:18:52.435 --> 01:18:57.395
+<v Fernanda Murciano Cidade>Vamos at&#233; ele aqui &quot;cpf usu&#225;rio&quot; que eu vou baixar &quot;cpf usu&#225;rio&quot; n&#227;o</v>
+
+01:19:11.955 --> 01:19:15.235
+<v Fernanda Murciano Cidade>Nome usu&#225;rio que vai ser o Arthur 14</v>
+
+01:19:22.435 --> 01:19:25.315
+<v Fernanda Murciano Cidade>Pereira 40 e CPF 14</v>
+
+01:19:31.275 --> 01:19:31.515
+<v Fernanda Murciano Cidade>Jesus.</v>
+
+01:19:32.835 --> 01:19:37.315
+<v Fernanda Murciano Cidade>e de com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:19:42.035 --> 01:19:42.355
+<v Fernanda Murciano Cidade>Thome.</v>
+
+01:19:43.795 --> 01:19:45.635
+<v Fernanda Murciano Cidade>Perfeito! Feito isso!</v>
+
+01:19:47.395 --> 01:19:48.435
+<v Fernanda Murciano Cidade>Executamos.</v>
+
+01:19:50.515 --> 01:20:03.155
+<v Fernanda Murciano Cidade>a nossa primeira tabela. A nossa segunda tabela, n&#243;s temos aqui, n&#243;s temos que criar todas a parte, &#243;, saldo. Vamos criar saldo, ent&#227;o.</v>
+
+01:20:14.035 --> 01:20:14.675
+<v Fernanda Murciano Cidade>I did.</v>
+
+01:20:26.675 --> 01:20:29.075
+<v Fernanda Murciano Cidade>Tipo money. Perfeito.</v>
+
+01:20:31.075 --> 01:20:37.955
+<v Fernanda Murciano Cidade>Eu vou criar as outras, n&#243;s temos aqui, vamos ter tipo investimento, ent&#227;o.</v>
+
+01:20:42.555 --> 01:20:46.195
+<v Fernanda Murciano Cidade>a gente passear aqui, por exemplo, com a com a Tavares</v>
+
+01:21:21.955 --> 01:21:27.795
+<v Fernanda Murciano Cidade>a gente j&#225; fez o de usu&#225;rio ent&#227;o &#233; ficar</v>
+
+01:21:29.235 --> 01:21:29.995
+<v Fernanda Murciano Cidade>I did.</v>
+
+01:21:37.275 --> 01:21:38.355
+<v Fernanda Murciano Cidade>Perfeito!</v>
+
+01:21:42.275 --> 01:21:42.795
+<v Fernanda Murciano Cidade>Au</v>
+
+01:21:45.155 --> 01:21:45.795
+<v Fernanda Murciano Cidade>I Jesus.</v>
+
+01:21:48.035 --> 01:21:48.115
+<v Fernanda Murciano Cidade>So.</v>
+
+01:21:50.515 --> 01:22:09.155
+<v Fernanda Murciano Cidade>com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:22:11.235 --> 01:22:15.555
+<v Fernanda Murciano Cidade>Feito isso, vamos fazer tipo investimento.</v>
+
+01:22:20.355 --> 01:22:20.395
+<v Fernanda Murciano Cidade>O.</v>
+
+01:22:32.715 --> 01:22:33.035
+<v Fernanda Murciano Cidade>Martins.</v>
+
+01:22:34.835 --> 01:22:35.275
+<v Fernanda Murciano Cidade>Martins.</v>
+
+01:22:39.395 --> 01:22:41.195
+<v Fernanda Murciano Cidade>O investimento vai ter valor.</v>
+
+01:22:49.795 --> 01:22:50.995
+<v Fernanda Murciano Cidade>Do tipo money.</v>
+
+01:23:32.875 --> 01:23:34.355
+<v Fernanda Murciano Cidade>Toma as fritas com a com a com a com a com a.</v>
+
+01:23:44.075 --> 01:23:46.915
+<v Fernanda Murciano Cidade>Maria Rocha Jesus.</v>
+
+01:23:51.155 --> 01:23:51.955
+<v Fernanda Murciano Cidade>Nome.</v>
+
+01:24:03.995 --> 01:24:04.755
+<v Fernanda Murciano Cidade>Teixeira.</v>
+
+01:24:12.835 --> 01:24:16.275
+<v Fernanda Murciano Cidade>Que voc&#234; me desse mal.</v>
+
+01:24:18.035 --> 01:24:19.955
+<v Fernanda Murciano Cidade>5 dando 2</v>
+
+01:24:22.435 --> 01:24:24.755
+<v Fernanda Murciano Cidade>E vamos ter risco.</v>
+
+01:24:30.115 --> 01:24:30.835
+<v Fernanda Murciano Cidade>O risco.</v>
+
+01:24:32.755 --> 01:24:33.395
+<v Fernanda Murciano Cidade>Jesus here.</v>
+
+01:24:45.795 --> 01:24:47.395
+<v Fernanda Murciano Cidade>Vamos s&#243; criar aqui.</v>
+
+01:24:49.555 --> 01:24:57.315
+<v Fernanda Murciano Cidade>Feito isso, estamos com a nossa consulta feita Vamos aqui</v>
+
+01:25:01.595 --> 01:25:05.075
+<v Fernanda Murciano Cidade>Vamos fazer um outer table para a gente</v>
+
+01:25:07.475 --> 01:25:07.555
+<v Fernanda Murciano Cidade>Um.</v>
+
+01:25:09.715 --> 01:25:10.315
+<v Fernanda Murciano Cidade>Aldo.</v>
+
+01:25:20.195 --> 01:25:20.235
+<v Fernanda Murciano Cidade>I.</v>
+
+01:25:27.755 --> 01:25:28.355
+<v Fernanda Murciano Cidade>da gente.</v>
+
+01:25:29.555 --> 01:25:43.955
+<v Fernanda Murciano Cidade>adicionar as chaves estrangeiras n&#233; a gente fez Ent&#227;o primeiramente aqui &#243; em investimento n&#227;o temos o que a gente colocou que o FR de tipo de investimento</v>
+
+01:25:44.995 --> 01:25:48.035
+<v Fernanda Murciano Cidade>ent&#227;o out the table</v>
+
+01:25:52.675 --> 01:25:57.475
+<v Fernanda Murciano Cidade>Olha, t&#225; belo investimento</v>
+
+01:25:58.755 --> 01:26:11.635
+<v Fernanda Murciano Cidade>A DD &#233; ficar, como eu tinha colocado o nome, &#233; ficar de tipo, a de tipo.</v>
+
+01:26:15.155 --> 01:26:16.355
+<v Fernanda Murciano Cidade>que &#233; o tipo</v>
+
+01:26:39.075 --> 01:26:39.115
+<v Fernanda Murciano Cidade>E</v>
+
+01:26:40.715 --> 01:26:41.075
+<v Fernanda Murciano Cidade>Santos.</v>
+
+01:26:46.195 --> 01:26:54.715
+<v Fernanda Murciano Cidade>e a gente vai ver aqui que vamos ter investimento, valor investido, data de Escuta, perfeito!</v>
+
+01:26:54.915 --> 01:26:55.115
+<v Fernanda Murciano Cidade>Santos.</v>
+
+01:26:56.075 --> 01:27:00.395
+<v Fernanda Murciano Cidade>Estamos tudo certo. E a&#237; n&#227;o Santos Alves. Vamos Santos.</v>
+
+01:27:04.835 --> 01:27:13.515
+<v Fernanda Murciano Cidade>Vamos colocar a&#237; o outer table tamb&#233;m e a&#237; eu s&#243; vou fazer uma vez e a gente vai com a de A</v>
+
+01:27:18.155 --> 01:27:20.395
+<v Fernanda Murciano Cidade>Que a&#237; a gente vai estar indo beijo</v>
+
+01:27:41.275 --> 01:27:43.235
+<v Fernanda Murciano Cidade>Vamos l&#225; a Dire&#231;&#227;o.</v>
+
+01:27:49.955 --> 01:27:50.315
+<v Fernanda Murciano Cidade>De.</v>
+
+01:27:51.675 --> 01:27:51.955
+<v Fernanda Murciano Cidade>Okay.</v>
+
+01:27:53.995 --> 01:27:56.955
+<v Fernanda Murciano Cidade>Franco Franco Franco Franco Franco Franco Franco Franco Franco Franco Franco</v>
+
+01:28:04.715 --> 01:28:13.115
+<v Fernanda Murciano Cidade>Abreu. Abreu troco. Eu sempre troco, gente. Posi&#231;&#227;o. Refer&#234;ncias.</v>
+
+01:28:14.635 --> 01:28:19.355
+<v Fernanda Murciano Cidade>e ainda t&#225; vendo tipo investimento</v>
+
+01:28:21.435 --> 01:28:22.235
+<v Fernanda Murciano Cidade>Have a fish funny?</v>
+
+01:28:24.875 --> 01:28:43.915
+<v Fernanda Murciano Cidade>Oliveira, tipo, t&#225;. Ent&#227;o aqui, basicamente, estou pedindo para alterar a tabela de investimentos e trazer para eu ficar tipo a chave estrangeira com a refer&#234;ncia a esta tabela, que &#233; o tipo de investimento. Ent&#227;o executamos com a</v>
+
+01:28:56.235 --> 01:29:16.035
+<v Fernanda Murciano Cidade>Toma com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a</v>
+
+01:29:16.075 --> 01:29:26.755
+<v Fernanda Murciano Cidade>Abreu com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com a com</v>
+
+01:29:40.555 --> 01:29:40.915
+<v Fernanda Murciano Cidade>Martins a</v>
+
+01:29:42.395 --> 01:29:54.835
+<v Fernanda Murciano Cidade>Perfeito! Eiri, executamos certinho. E a gente faz a mesma coisa com a outras. Perfeito, pessoal? Oi?</v>
+
+01:30:07.355 --> 01:30:25.355
+<v Fernanda Murciano Cidade>Beleza, pessoal, vamos ficando por aqui, na pr&#243;xima aula. A gente finaliza aqui essa tabela e a gente j&#225; inicia as proceders e as traders, t&#225; bom? Qualquer d&#250;vida, eu estou &#224; disposi&#231;&#227;o no Lessa. Professor Lessa.</v>
